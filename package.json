@@ -1,0 +1,36 @@
+{
+  "name": "aitextgame",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "world": "ts-node src/index.ts",
+    "terrain": "ts-node src/tools/generateTerrain.ts",
+    "map": "ts-node src/renderMap.ts",
+    "map:full": "ts-node src/renderMapFull.ts",
+    "map:both": "npm run -s map && npm run -s map:full",
+    "map:serve": "ts-node src/tools/serveMap.ts",
+    "seed": "ts-node src/world/seed.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.10.0",
+    "drizzle-kit": "^0.31.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^16.6.1",
+    "drizzle-orm": "^0.44.7",
+    "groq-sdk": "^0.34.0",
+    "simplex-noise": "^4.0.3"
+  }
+}
